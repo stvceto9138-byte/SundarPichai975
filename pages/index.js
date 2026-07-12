@@ -31,7 +31,7 @@ const aiChatbots = [
 
 export default function Home({ allPostsData }) {
   return (
-    <div style={{ backgroundColor: 'green', minHeight: '100vh', padding: '1rem' }}>
+    <div style={{ backgroundColor: 'red', color: 'white', minHeight: '100vh', padding: '1rem' }}>
       <Layout home>
         <Head>
           <title>{siteTitle}</title>
@@ -60,7 +60,7 @@ export default function Home({ allPostsData }) {
                   href={url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  style={{ fontSize: 'x-large', color: '#0070f3', fontWeight: 'bold' }}
+                  style={{ fontSize: 'x-large', color: 'white', fontWeight: 'bold' }}
                 >
                   {name}
                 </a>
